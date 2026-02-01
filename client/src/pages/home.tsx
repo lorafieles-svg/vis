@@ -26,7 +26,6 @@ import {
   BarChart3,
   MessageSquare
 } from "lucide-react";
-import { SiWildberries } from "react-icons/si";
 
 import product1 from "@/assets/images/product-1.png";
 import product2 from "@/assets/images/product-2.png";
